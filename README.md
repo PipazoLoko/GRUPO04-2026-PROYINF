@@ -3,7 +3,7 @@
 Este es el repositorio del *Grupo 4*, cuyos integrantes son:
 
 * Felipe Luengo - 202473509-8
-* Integrante 2 - Rol
+* Benjamin Solis - 202430511-5
 * Integrante 3 - Rol
 * Integrante 4 - Rol
 * **Tutor**: Miguel Huerta
